@@ -5,6 +5,12 @@ Manual additions welcome — open a PR to this repo.
 
 ---
 
+## 2026-11-16
+
+### 1 New MCP Servers Discovered
+
+- [GitHub Discussions](https://github.com/modelcontextprotocol/modelcontextprotocol/discussions)
+
 ## 2026-11-09
 
 ### 1 New MCP Servers Discovered
