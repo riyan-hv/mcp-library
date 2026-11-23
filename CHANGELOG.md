@@ -5,6 +5,43 @@ Manual additions welcome — open a PR to this repo.
 
 ---
 
+## 2026-11-23
+
+### 344 New MCP Servers Discovered
+
+- [actimod/onaa-protocol](https://github.com/actimod/onaa-protocol)
+- [benjaminsamson0210/nexusgrid-mcp](https://github.com/benjaminsamson0210/nexusgrid-mcp)
+- [Nutshell2000/agent-data-tools](https://github.com/Nutshell2000/agent-data-tools)
+- [camerxnduff/x402-router-mcp](https://github.com/camerxnduff/x402-router-mcp)
+- [KonstantinStarovoytov/kitden](https://github.com/KonstantinStarovoytov/kitden)
+- [Muzaqil555/gemini-pro-mcp](https://github.com/Muzaqil555/gemini-pro-mcp)
+- [swarmnest/swarmnest-mcp](https://github.com/swarmnest/swarmnest-mcp)
+- [btsouth/toolport](https://github.com/btsouth/toolport)
+- [sunwen1983/mcpgate](https://github.com/sunwen1983/mcpgate)
+- [caijianxiong2007-prog/bayze-mcp](https://github.com/caijianxiong2007-prog/bayze-mcp)
+- [sealbridge/sealbridge](https://github.com/sealbridge/sealbridge)
+- [OrestKlymko/penlydoc-mcp](https://github.com/OrestKlymko/penlydoc-mcp)
+- [pourdev/pour-cli](https://github.com/pourdev/pour-cli)
+- [JackLuciano/claude-bridge-blender](https://github.com/JackLuciano/claude-bridge-blender)
+- [cenitu/inventor-mcp-server](https://github.com/cenitu/inventor-mcp-server)
+- [codie1982/chorono-editor](https://github.com/codie1982/chorono-editor)
+- [DeanChensj/jiangshan-map](https://github.com/DeanChensj/jiangshan-map)
+- [devtalh/backdraw](https://github.com/devtalh/backdraw)
+- [Dinoctor/dinoctor-mcp](https://github.com/Dinoctor/dinoctor-mcp)
+- [eduair94/spotify-data-mcp](https://github.com/eduair94/spotify-data-mcp)
+- [emirmrkaljevic/mesh2cad](https://github.com/emirmrkaljevic/mesh2cad)
+- [fengseekling-coder/gravityport](https://github.com/fengseekling-coder/gravityport)
+- [haikuotianko/doubao-image-mcp](https://github.com/haikuotianko/doubao-image-mcp)
+- [johancoppens/3dcraft](https://github.com/johancoppens/3dcraft)
+- [konglingbukong/gpt-image-studio](https://github.com/konglingbukong/gpt-image-studio)
+- [Lory97/tag-per-track-mcp](https://github.com/Lory97/tag-per-track-mcp)
+- [luchtan-GIT/m4r-data](https://github.com/luchtan-GIT/m4r-data)
+- [samarmstrong/openmep](https://github.com/samarmstrong/openmep)
+- [serionist/omniverse-mcp](https://github.com/serionist/omniverse-mcp)
+- [synopsys0/postfader-fl-studio-mcp](https://github.com/synopsys0/postfader-fl-studio-mcp)
+
+_(and 314 more — see known_servers.json)_
+
 ## 2026-11-16
 
 ### 1 New MCP Servers Discovered
