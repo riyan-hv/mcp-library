@@ -5,6 +5,43 @@ Manual additions welcome — open a PR to this repo.
 
 ---
 
+## 2026-11-30
+
+### 80 New MCP Servers Discovered
+
+- [charleswei118/web2mcp](https://github.com/charleswei118/web2mcp)
+- [martinPisacreta/textokit-mcp](https://github.com/martinPisacreta/textokit-mcp)
+- [sinogate-hq/sinogate-mcp](https://github.com/sinogate-hq/sinogate-mcp)
+- [sr-dash/heliofleet-mcp](https://github.com/sr-dash/heliofleet-mcp)
+- [gaoruitech/genrelay-mcp](https://github.com/gaoruitech/genrelay-mcp)
+- [mohakmalviya/frugal-blender-mcp](https://github.com/mohakmalviya/frugal-blender-mcp)
+- [SavasTanriverdi/moho-studio-mcp](https://github.com/SavasTanriverdi/moho-studio-mcp)
+- [dev-vinayagastya/verse-mcp](https://github.com/dev-vinayagastya/verse-mcp)
+- [K11-Software-Solutions/k11techlab-selenium-qa-mcp](https://github.com/K11-Software-Solutions/k11techlab-selenium-qa-mcp)
+- [backmeupplz/tugport](https://github.com/backmeupplz/tugport)
+- [MarcoAcce/ServiceNow_Developer_Panel](https://github.com/MarcoAcce/ServiceNow_Developer_Panel)
+- [ParalonCloud/paralon-mcp](https://github.com/ParalonCloud/paralon-mcp)
+- [calligraphysystems/vibe-hardware-mcp](https://github.com/calligraphysystems/vibe-hardware-mcp)
+- [m16khb-org/issueops](https://github.com/m16khb-org/issueops)
+- [softkleenex/open-primeagent](https://github.com/softkleenex/open-primeagent)
+- [bompus/swarmail](https://github.com/bompus/swarmail)
+- [otipi-il/otipi-mcp](https://github.com/otipi-il/otipi-mcp)
+- [faucetdb/faucet](https://github.com/faucetdb/faucet)
+- [Idle-Sync/db-conn-mcp](https://github.com/Idle-Sync/db-conn-mcp)
+- [stand-out-of-my-sun/diogenes-database-intelligence-mcp](https://github.com/stand-out-of-my-sun/diogenes-database-intelligence-mcp)
+- [heuristicolab/ctxfw](https://github.com/heuristicolab/ctxfw)
+- [neoma-pcam/pcam-live](https://github.com/neoma-pcam/pcam-live)
+- [K11-Software-Solutions/k11techlab-performance-qa-mcp](https://github.com/K11-Software-Solutions/k11techlab-performance-qa-mcp)
+- [leeguooooo/iphone-use](https://github.com/leeguooooo/iphone-use)
+- [runkids/figlens](https://github.com/runkids/figlens)
+- [asopitech-labs/global-executables](https://github.com/asopitech-labs/global-executables)
+- [Dmitry-Kov/ooxml-integrity](https://github.com/Dmitry-Kov/ooxml-integrity)
+- [ipvolt/proxy-toolkit-mcp](https://github.com/ipvolt/proxy-toolkit-mcp)
+- [stand-out-of-my-sun/diogenes-dev-utilities-mcp](https://github.com/stand-out-of-my-sun/diogenes-dev-utilities-mcp)
+- [oov1317/singularis-mcp](https://github.com/oov1317/singularis-mcp)
+
+_(and 50 more — see known_servers.json)_
+
 ## 2026-11-23
 
 ### 344 New MCP Servers Discovered

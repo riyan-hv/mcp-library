@@ -25147,7 +25147,327 @@
     {
       "name": "jorgeortega/openapi-agentify",
       "url": "https://github.com/jorgeortega/openapi-agentify"
+    },
+    {
+      "name": "charleswei118/web2mcp",
+      "url": "https://github.com/charleswei118/web2mcp"
+    },
+    {
+      "name": "martinPisacreta/textokit-mcp",
+      "url": "https://github.com/martinPisacreta/textokit-mcp"
+    },
+    {
+      "name": "sinogate-hq/sinogate-mcp",
+      "url": "https://github.com/sinogate-hq/sinogate-mcp"
+    },
+    {
+      "name": "sr-dash/heliofleet-mcp",
+      "url": "https://github.com/sr-dash/heliofleet-mcp"
+    },
+    {
+      "name": "gaoruitech/genrelay-mcp",
+      "url": "https://github.com/gaoruitech/genrelay-mcp"
+    },
+    {
+      "name": "mohakmalviya/frugal-blender-mcp",
+      "url": "https://github.com/mohakmalviya/frugal-blender-mcp"
+    },
+    {
+      "name": "SavasTanriverdi/moho-studio-mcp",
+      "url": "https://github.com/SavasTanriverdi/moho-studio-mcp"
+    },
+    {
+      "name": "dev-vinayagastya/verse-mcp",
+      "url": "https://github.com/dev-vinayagastya/verse-mcp"
+    },
+    {
+      "name": "K11-Software-Solutions/k11techlab-selenium-qa-mcp",
+      "url": "https://github.com/K11-Software-Solutions/k11techlab-selenium-qa-mcp"
+    },
+    {
+      "name": "backmeupplz/tugport",
+      "url": "https://github.com/backmeupplz/tugport"
+    },
+    {
+      "name": "MarcoAcce/ServiceNow_Developer_Panel",
+      "url": "https://github.com/MarcoAcce/ServiceNow_Developer_Panel"
+    },
+    {
+      "name": "ParalonCloud/paralon-mcp",
+      "url": "https://github.com/ParalonCloud/paralon-mcp"
+    },
+    {
+      "name": "calligraphysystems/vibe-hardware-mcp",
+      "url": "https://github.com/calligraphysystems/vibe-hardware-mcp"
+    },
+    {
+      "name": "m16khb-org/issueops",
+      "url": "https://github.com/m16khb-org/issueops"
+    },
+    {
+      "name": "softkleenex/open-primeagent",
+      "url": "https://github.com/softkleenex/open-primeagent"
+    },
+    {
+      "name": "bompus/swarmail",
+      "url": "https://github.com/bompus/swarmail"
+    },
+    {
+      "name": "otipi-il/otipi-mcp",
+      "url": "https://github.com/otipi-il/otipi-mcp"
+    },
+    {
+      "name": "faucetdb/faucet",
+      "url": "https://github.com/faucetdb/faucet"
+    },
+    {
+      "name": "Idle-Sync/db-conn-mcp",
+      "url": "https://github.com/Idle-Sync/db-conn-mcp"
+    },
+    {
+      "name": "stand-out-of-my-sun/diogenes-database-intelligence-mcp",
+      "url": "https://github.com/stand-out-of-my-sun/diogenes-database-intelligence-mcp"
+    },
+    {
+      "name": "heuristicolab/ctxfw",
+      "url": "https://github.com/heuristicolab/ctxfw"
+    },
+    {
+      "name": "neoma-pcam/pcam-live",
+      "url": "https://github.com/neoma-pcam/pcam-live"
+    },
+    {
+      "name": "K11-Software-Solutions/k11techlab-performance-qa-mcp",
+      "url": "https://github.com/K11-Software-Solutions/k11techlab-performance-qa-mcp"
+    },
+    {
+      "name": "leeguooooo/iphone-use",
+      "url": "https://github.com/leeguooooo/iphone-use"
+    },
+    {
+      "name": "runkids/figlens",
+      "url": "https://github.com/runkids/figlens"
+    },
+    {
+      "name": "asopitech-labs/global-executables",
+      "url": "https://github.com/asopitech-labs/global-executables"
+    },
+    {
+      "name": "Dmitry-Kov/ooxml-integrity",
+      "url": "https://github.com/Dmitry-Kov/ooxml-integrity"
+    },
+    {
+      "name": "ipvolt/proxy-toolkit-mcp",
+      "url": "https://github.com/ipvolt/proxy-toolkit-mcp"
+    },
+    {
+      "name": "stand-out-of-my-sun/diogenes-dev-utilities-mcp",
+      "url": "https://github.com/stand-out-of-my-sun/diogenes-dev-utilities-mcp"
+    },
+    {
+      "name": "oov1317/singularis-mcp",
+      "url": "https://github.com/oov1317/singularis-mcp"
+    },
+    {
+      "name": "shlim-t/labview-mcp",
+      "url": "https://github.com/shlim-t/labview-mcp"
+    },
+    {
+      "name": "xtell-cn/xtell-serial",
+      "url": "https://github.com/xtell-cn/xtell-serial"
+    },
+    {
+      "name": "barzoj/somtoday-mcp",
+      "url": "https://github.com/barzoj/somtoday-mcp"
+    },
+    {
+      "name": "benjaminstary/superzoo-mcp",
+      "url": "https://github.com/benjaminstary/superzoo-mcp"
+    },
+    {
+      "name": "seyone22/ikman-gateway",
+      "url": "https://github.com/seyone22/ikman-gateway"
+    },
+    {
+      "name": "TheCartAI/cartai-mcp-server",
+      "url": "https://github.com/TheCartAI/cartai-mcp-server"
+    },
+    {
+      "name": "valueguysam/xoom-foods-mcp",
+      "url": "https://github.com/valueguysam/xoom-foods-mcp"
+    },
+    {
+      "name": "ethereaglehq/privatools-mcp",
+      "url": "https://github.com/ethereaglehq/privatools-mcp"
+    },
+    {
+      "name": "brunopompeo1/brazil-ai-fiscal-apis-x402",
+      "url": "https://github.com/brunopompeo1/brazil-ai-fiscal-apis-x402"
+    },
+    {
+      "name": "genesiscode2026/velqiris-alexa-market-truth",
+      "url": "https://github.com/genesiscode2026/velqiris-alexa-market-truth"
+    },
+    {
+      "name": "2848823170/docuclean-ledger-mcp",
+      "url": "https://github.com/2848823170/docuclean-ledger-mcp"
+    },
+    {
+      "name": "luca-network/spr",
+      "url": "https://github.com/luca-network/spr"
+    },
+    {
+      "name": "Paymos-labs/mcp",
+      "url": "https://github.com/Paymos-labs/mcp"
+    },
+    {
+      "name": "TillaCrypto/tilla",
+      "url": "https://github.com/TillaCrypto/tilla"
+    },
+    {
+      "name": "tradermarketcap/tradermarketcap-open",
+      "url": "https://github.com/tradermarketcap/tradermarketcap-open"
+    },
+    {
+      "name": "zeroatflops/flopsindex",
+      "url": "https://github.com/zeroatflops/flopsindex"
+    },
+    {
+      "name": "craigmbrown/blindoracle-mcp",
+      "url": "https://github.com/craigmbrown/blindoracle-mcp"
+    },
+    {
+      "name": "laaielichter/Godotwright",
+      "url": "https://github.com/laaielichter/Godotwright"
+    },
+    {
+      "name": "wminno/cardmarket-mcp",
+      "url": "https://github.com/wminno/cardmarket-mcp"
+    },
+    {
+      "name": "RizgarOzan/playcal",
+      "url": "https://github.com/RizgarOzan/playcal"
+    },
+    {
+      "name": "leonhardprinz/healthaccess-mcp",
+      "url": "https://github.com/leonhardprinz/healthaccess-mcp"
+    },
+    {
+      "name": "Archaofan/xusbcan-cli",
+      "url": "https://github.com/Archaofan/xusbcan-cli"
+    },
+    {
+      "name": "arif-js/citepath",
+      "url": "https://github.com/arif-js/citepath"
+    },
+    {
+      "name": "kevmoz/macaroon-bible-evidence-mcp",
+      "url": "https://github.com/kevmoz/macaroon-bible-evidence-mcp"
+    },
+    {
+      "name": "goyohan0611-png/turnbook",
+      "url": "https://github.com/goyohan0611-png/turnbook"
+    },
+    {
+      "name": "jzhao234/big-brain",
+      "url": "https://github.com/jzhao234/big-brain"
+    },
+    {
+      "name": "dotcom-tools/mcp",
+      "url": "https://github.com/dotcom-tools/mcp"
+    },
+    {
+      "name": "AceDataCloud/FishMCP",
+      "url": "https://github.com/AceDataCloud/FishMCP"
+    },
+    {
+      "name": "ColinGPT9/clips-studio",
+      "url": "https://github.com/ColinGPT9/clips-studio"
+    },
+    {
+      "name": "fetchtranscript/mcp-server",
+      "url": "https://github.com/fetchtranscript/mcp-server"
+    },
+    {
+      "name": "OgnjenAdzic28/hush",
+      "url": "https://github.com/OgnjenAdzic28/hush"
+    },
+    {
+      "name": "wdfdaivd/skilltide-mcp",
+      "url": "https://github.com/wdfdaivd/skilltide-mcp"
+    },
+    {
+      "name": "heyyviv/web-shooter",
+      "url": "https://github.com/heyyviv/web-shooter"
+    },
+    {
+      "name": "cleanedweb/cleanedweb-mcp",
+      "url": "https://github.com/cleanedweb/cleanedweb-mcp"
+    },
+    {
+      "name": "mambalabsdev/mcp-job-posting-liveness-checker",
+      "url": "https://github.com/mambalabsdev/mcp-job-posting-liveness-checker"
+    },
+    {
+      "name": "mambalabsdev/mcp-youtube-shorts-scraper",
+      "url": "https://github.com/mambalabsdev/mcp-youtube-shorts-scraper"
+    },
+    {
+      "name": "pecopeko/mcp-public-intel",
+      "url": "https://github.com/pecopeko/mcp-public-intel"
+    },
+    {
+      "name": "serper-live/serper-live-mcp",
+      "url": "https://github.com/serper-live/serper-live-mcp"
+    },
+    {
+      "name": "svenkroll/mcp-gemini-search",
+      "url": "https://github.com/svenkroll/mcp-gemini-search"
+    },
+    {
+      "name": "UniqueDomains/mcp-server",
+      "url": "https://github.com/UniqueDomains/mcp-server"
+    },
+    {
+      "name": "VerbatimCV/verbatimcv-mcp",
+      "url": "https://github.com/VerbatimCV/verbatimcv-mcp"
+    },
+    {
+      "name": "Guard-Core/guard-core-mcp",
+      "url": "https://github.com/Guard-Core/guard-core-mcp"
+    },
+    {
+      "name": "Phygital-Brain/phygital-key-mcp",
+      "url": "https://github.com/Phygital-Brain/phygital-key-mcp"
+    },
+    {
+      "name": "commentkeyword/agent-toolkit",
+      "url": "https://github.com/commentkeyword/agent-toolkit"
+    },
+    {
+      "name": "futureweb/intervals-mcp-server",
+      "url": "https://github.com/futureweb/intervals-mcp-server"
+    },
+    {
+      "name": "rapidoddsapi/rapidoddsapi-mcp",
+      "url": "https://github.com/rapidoddsapi/rapidoddsapi-mcp"
+    },
+    {
+      "name": "Caravaca-Labs/pagetranslate-mcp",
+      "url": "https://github.com/Caravaca-Labs/pagetranslate-mcp"
+    },
+    {
+      "name": "acidvegas/kanopy",
+      "url": "https://github.com/acidvegas/kanopy"
+    },
+    {
+      "name": "mtangoz/grill",
+      "url": "https://github.com/mtangoz/grill"
+    },
+    {
+      "name": "roarose/stemseal",
+      "url": "https://github.com/roarose/stemseal"
     }
   ],
-  "last_updated": "2026-11-23"
+  "last_updated": "2026-11-30"
 }
