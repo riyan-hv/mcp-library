@@ -25467,7 +25467,31 @@
     {
       "name": "roarose/stemseal",
       "url": "https://github.com/roarose/stemseal"
+    },
+    {
+      "name": "accessproofhq/accessproof-fix",
+      "url": "https://github.com/accessproofhq/accessproof-fix"
+    },
+    {
+      "name": "ewist/Relay-Agent-Service",
+      "url": "https://github.com/ewist/Relay-Agent-Service"
+    },
+    {
+      "name": "palchukovsky/just-mcp-work",
+      "url": "https://github.com/palchukovsky/just-mcp-work"
+    },
+    {
+      "name": "DonParalon85/memory-v.2-alpha",
+      "url": "https://github.com/DonParalon85/memory-v.2-alpha"
+    },
+    {
+      "name": "editin-labs/editin-record",
+      "url": "https://github.com/editin-labs/editin-record"
+    },
+    {
+      "name": "HumanHarness/MOGA",
+      "url": "https://github.com/HumanHarness/MOGA"
     }
   ],
-  "last_updated": "2026-11-30"
+  "last_updated": "2026-12-07"
 }

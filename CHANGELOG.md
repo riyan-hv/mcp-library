@@ -5,6 +5,17 @@ Manual additions welcome — open a PR to this repo.
 
 ---
 
+## 2026-12-07
+
+### 6 New MCP Servers Discovered
+
+- [accessproofhq/accessproof-fix](https://github.com/accessproofhq/accessproof-fix)
+- [ewist/Relay-Agent-Service](https://github.com/ewist/Relay-Agent-Service)
+- [palchukovsky/just-mcp-work](https://github.com/palchukovsky/just-mcp-work)
+- [DonParalon85/memory-v.2-alpha](https://github.com/DonParalon85/memory-v.2-alpha)
+- [editin-labs/editin-record](https://github.com/editin-labs/editin-record)
+- [HumanHarness/MOGA](https://github.com/HumanHarness/MOGA)
+
 ## 2026-11-30
 
 ### 80 New MCP Servers Discovered
