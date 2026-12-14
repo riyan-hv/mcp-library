@@ -25491,7 +25491,35 @@
     {
       "name": "HumanHarness/MOGA",
       "url": "https://github.com/HumanHarness/MOGA"
+    },
+    {
+      "name": "pandaGaume/mcp-broker",
+      "url": "https://github.com/pandaGaume/mcp-broker"
+    },
+    {
+      "name": "HIIIOCG/Yugodo-Live",
+      "url": "https://github.com/HIIIOCG/Yugodo-Live"
+    },
+    {
+      "name": "RohanRajesh55/MediSense-AI",
+      "url": "https://github.com/RohanRajesh55/MediSense-AI"
+    },
+    {
+      "name": "arvindrk/us-gov-public-data",
+      "url": "https://github.com/arvindrk/us-gov-public-data"
+    },
+    {
+      "name": "simplebytes-com/hypertxt-python",
+      "url": "https://github.com/simplebytes-com/hypertxt-python"
+    },
+    {
+      "name": "shadow1x88/doc2schema",
+      "url": "https://github.com/shadow1x88/doc2schema"
+    },
+    {
+      "name": "n24q02m/workspace",
+      "url": "https://github.com/n24q02m/workspace"
     }
   ],
-  "last_updated": "2026-12-07"
+  "last_updated": "2026-12-14"
 }

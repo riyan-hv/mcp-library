@@ -5,6 +5,18 @@ Manual additions welcome — open a PR to this repo.
 
 ---
 
+## 2026-12-14
+
+### 7 New MCP Servers Discovered
+
+- [pandaGaume/mcp-broker](https://github.com/pandaGaume/mcp-broker)
+- [HIIIOCG/Yugodo-Live](https://github.com/HIIIOCG/Yugodo-Live)
+- [RohanRajesh55/MediSense-AI](https://github.com/RohanRajesh55/MediSense-AI)
+- [arvindrk/us-gov-public-data](https://github.com/arvindrk/us-gov-public-data)
+- [simplebytes-com/hypertxt-python](https://github.com/simplebytes-com/hypertxt-python)
+- [shadow1x88/doc2schema](https://github.com/shadow1x88/doc2schema)
+- [n24q02m/workspace](https://github.com/n24q02m/workspace)
+
 ## 2026-12-07
 
 ### 6 New MCP Servers Discovered
