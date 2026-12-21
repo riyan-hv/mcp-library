@@ -5,6 +5,14 @@ Manual additions welcome — open a PR to this repo.
 
 ---
 
+## 2026-12-21
+
+### 3 New MCP Servers Discovered
+
+- [Rynix01/mcapitr-minecraft-server-status-mcp](https://github.com/Rynix01/mcapitr-minecraft-server-status-mcp)
+- [sbanthia92/second-read](https://github.com/sbanthia92/second-read)
+- [andronaft/poolpro-mcp](https://github.com/andronaft/poolpro-mcp)
+
 ## 2026-12-14
 
 ### 7 New MCP Servers Discovered

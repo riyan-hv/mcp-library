@@ -25519,7 +25519,19 @@
     {
       "name": "n24q02m/workspace",
       "url": "https://github.com/n24q02m/workspace"
+    },
+    {
+      "name": "Rynix01/mcapitr-minecraft-server-status-mcp",
+      "url": "https://github.com/Rynix01/mcapitr-minecraft-server-status-mcp"
+    },
+    {
+      "name": "sbanthia92/second-read",
+      "url": "https://github.com/sbanthia92/second-read"
+    },
+    {
+      "name": "andronaft/poolpro-mcp",
+      "url": "https://github.com/andronaft/poolpro-mcp"
     }
   ],
-  "last_updated": "2026-12-14"
+  "last_updated": "2026-12-21"
 }
